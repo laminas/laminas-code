@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "26d439635373f96f5dffbb9a4e25948e",
+    "content-hash": "1a0a6cfd1fe14b447c28027f5537ec02",
     "packages": [],
     "packages-dev": [
         {
@@ -907,23 +907,23 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.22.1",
+            "version": "0.23.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "0ca44dc575ed7b7d3720e5067c7192f0432ed6ab"
+                "reference": "4343e4cd3654d20a72ec9c453a823f9d6b2b1e29"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/0ca44dc575ed7b7d3720e5067c7192f0432ed6ab",
-                "reference": "0ca44dc575ed7b7d3720e5067c7192f0432ed6ab",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/4343e4cd3654d20a72ec9c453a823f9d6b2b1e29",
+                "reference": "4343e4cd3654d20a72ec9c453a823f9d6b2b1e29",
                 "shasum": ""
             },
             "require": {
                 "boundwize/jsonrecast": "^1.0",
                 "composer-runtime-api": "^2.0",
-                "fidry/cpu-core-counter": "^1.4",
-                "nikic/php-parser": "^5.9",
+                "fidry/cpu-core-counter": "^1.5",
+                "nikic/php-parser": "^5.10",
                 "php": "^8.2"
             },
             "require-dev": {
@@ -954,7 +954,7 @@
                     "role": "Developer"
                 }
             ],
-            "description": "Configurable PHP architecture guards — define your layers and rules, then keep them enforced",
+            "description": "Ultra-fast configurable PHP architecture guards — define your layers and rules, then keep them enforced",
             "homepage": "https://github.com/boundwize/structarmed",
             "keywords": [
                 "Enforcement",
@@ -962,18 +962,25 @@
                 "architecture",
                 "ddd",
                 "dev",
+                "fast",
+                "fixer",
+                "high-performance",
                 "layer",
                 "mvc",
+                "patcher",
+                "performance",
+                "performant",
                 "psr1",
                 "psr12",
                 "psr15",
                 "psr4",
+                "speed",
                 "static analysis",
                 "yagni"
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.22.1"
+                "source": "https://github.com/boundwize/structarmed/tree/0.23.0"
             },
             "funding": [
                 {
@@ -981,8 +988,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-22T08:33:41+00:00",
-            "published-time": "2026-11-22T08:34:02+00:00"
+            "time": "2026-12-11T08:46:29+00:00",
+            "published-time": "2026-12-11T08:47:00+00:00"
         },
         {
             "name": "composer/pcre",
@@ -1547,16 +1554,16 @@
         },
         {
             "name": "fidry/cpu-core-counter",
-            "version": "1.4.1",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/theofidry/cpu-core-counter.git",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032"
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/d384a7d0d6e67aa497327260ca95023e92dc2032",
-                "reference": "d384a7d0d6e67aa497327260ca95023e92dc2032",
+                "url": "https://api.github.com/repos/theofidry/cpu-core-counter/zipball/89ae8704b52a5a762789503878ed632fc172b3cc",
+                "reference": "89ae8704b52a5a762789503878ed632fc172b3cc",
                 "shasum": ""
             },
             "require": {
@@ -1597,7 +1604,7 @@
             ],
             "support": {
                 "issues": "https://github.com/theofidry/cpu-core-counter/issues",
-                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.4.1"
+                "source": "https://github.com/theofidry/cpu-core-counter/tree/1.5.0"
             },
             "funding": [
                 {
@@ -1605,8 +1612,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-29T22:11:39+00:00",
-            "published-time": "2026-09-29T22:12:43+00:00"
+            "time": "2026-12-02T09:50:32+00:00",
+            "published-time": "2026-12-02T09:53:45+00:00"
         },
         {
             "name": "kelunik/certificate",
@@ -2081,16 +2088,16 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -2132,10 +2139,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00",
-            "published-time": "2026-09-13T18:53:16+00:00"
+            "time": "2026-11-28T17:47:43+00:00",
+            "published-time": "2026-11-28T17:48:41+00:00"
         },
         {
             "name": "phar-io/manifest",
