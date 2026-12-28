@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "f85afb0e88a61342954e953c1c71293c",
+    "content-hash": "64839e8e3474988b9c2e92d85b23f05e",
     "packages": [],
     "packages-dev": [
         {
@@ -907,16 +907,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.24.0",
+            "version": "0.25.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "fee44d169e878988a9224bd806e18b81e9c15412"
+                "reference": "fd4e6c152fbcf487baed78ca9fb36ea3f983c341"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/fee44d169e878988a9224bd806e18b81e9c15412",
-                "reference": "fee44d169e878988a9224bd806e18b81e9c15412",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/fd4e6c152fbcf487baed78ca9fb36ea3f983c341",
+                "reference": "fd4e6c152fbcf487baed78ca9fb36ea3f983c341",
                 "shasum": ""
             },
             "require": {
@@ -980,7 +980,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.24.0"
+                "source": "https://github.com/boundwize/structarmed/tree/0.25.0"
             },
             "funding": [
                 {
@@ -992,8 +992,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-19T04:41:12+00:00",
-            "published-time": "2026-12-19T04:41:40+00:00"
+            "time": "2026-12-28T15:24:45+00:00",
+            "published-time": "2026-12-28T15:25:10+00:00"
         },
         {
             "name": "composer/pcre",
